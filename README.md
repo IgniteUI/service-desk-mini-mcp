@@ -51,6 +51,10 @@ The goal was to evaluate whether MCP guidance improves:
 - Build/runtime correctness
 - Developer correction effort
 
+## AI Skills
+
+The Ignite UI for Blazor skills the assistant used are kept in `.agents/skills/` as they were when the app was generated. They are a snapshot for this benchmark, not a source to install from: the current skills are published by [IgniteUI/igniteui-blazor](https://github.com/IgniteUI/igniteui-blazor/tree/master/skills).
+
 ## Notes
 
 This is a demo/benchmark application. It uses mock data only and does not include a backend.
